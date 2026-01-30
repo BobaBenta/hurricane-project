@@ -1,7 +1,7 @@
 if (input.acceleration(Dimension.X) > 15) {
     basic.showLeds(`
         . . . . .
-        . . . # .
+        . . . . .
         . . . . .
         . . . . .
         . . . . .
