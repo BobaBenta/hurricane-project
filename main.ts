@@ -1,5 +1,6 @@
 input.onGesture(Gesture.Shake, function () {
     radio.sendString("Hurricane")
+    basic.showIcon(IconNames.No)
 })
 radio.setGroup(10)
 radio.setTransmitPower(7)
